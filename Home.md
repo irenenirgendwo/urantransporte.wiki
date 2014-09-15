@@ -1,7 +1,27 @@
 Welcome to the urantransporte wiki!
-# Status
 
+##Datenmodelle / Datenbank: 
+Vorhanden, einzelne Beziehungen sind aber klärungs- bzw. ausbaufähig.
+Vorschlag das beim systematischen Ausbauen der Funktionalitäten zu machen.
+Entwurf.pdf ist Datenmodellentwurf
+- Datenbankmodell-Zeichnung machen und alles eintragen und jeweils aktuell halten für den Überblick
 
-# TODO
+## Funktionalitäten
+- Eingangsseite: rudimentär vorhanden
+- Daten einlesen: Erste Version vorhanden, i. kümmert sich um Ausbau.
+- Anlagen-Bearbeitung: Automatisch generiert, Synonyme noch einbauen
+- Transport-Bearbeitung: noch viel zu tun, z.B. Möglichkeiten Transportabschnitte mit Umschlagorten anzulegen
+- Beobachtungen: noch nichts gemacht, Beobachtungseingabe ermöglichen wäre ein weiterer Ansatzpunkt
+- Datenabruf: noch nichts gemacht, in transporte_controller?
+- Authentifizierungssystem
+  - Öffentlich: Beobachtungseingabe, Datenabruf
+  - Eingeschränkt: Listen einlesen, Daten verändern
+
+### Aktuelle Baustellen
+i: Dateien einlesen, Transportabschnitte ergänzen
+
+## Sonstiges
+- Deployment überlegen
+
 
 
