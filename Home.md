@@ -8,17 +8,19 @@ Entwurf.pdf ist Datenmodellentwurf
 
 ## Funktionalitäten
 - Eingangsseite: rudimentär vorhanden
-- Daten einlesen: Erste Version vorhanden, i. kümmert sich um Ausbau.
-- Anlagen-Bearbeitung: Automatisch generiert, Synonyme noch einbauen
-- Transport-Bearbeitung: noch viel zu tun, z.B. Möglichkeiten Transportabschnitte mit Umschlagorten anzulegen
+- Daten einlesen: Funktionsfähige Version vorhanden
+- Anlagen-Bearbeitung: Ausgebaut und schön designt, Kartenauswahl des Ortes soll noch dazu kommen.
+- Transport-Bearbeitung:
+* Transportabschnitte bearbeiten
+* Transporte zusammen führen - Wie?
+* Transporte aufspalten 
+* Umschläge bearbeiten und zur Ansicht hinzufügen
 - Beobachtungen: noch nichts gemacht, Beobachtungseingabe ermöglichen wäre ein weiterer Ansatzpunkt
 - Datenabruf: noch nichts gemacht, in transporte_controller?
 - Authentifizierungssystem
   - Öffentlich: Beobachtungseingabe, Datenabruf
   - Eingeschränkt: Listen einlesen, Daten verändern
 
-### Aktuelle Baustellen
-i: Dateien einlesen, Transportabschnitte ergänzen
 
 ## Sonstiges
 - Deployment überlegen
