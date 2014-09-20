@@ -7,23 +7,30 @@ Entwurf.pdf ist Datenmodellentwurf
 - Datenbankmodell-Zeichnung machen und alles eintragen und jeweils aktuell halten für den Überblick
 
 ## Funktionalitäten
-- Eingangsseite: rudimentär vorhanden
-- Daten einlesen: Funktionsfähige Version vorhanden
-- Anlagen-Bearbeitung: Ausgebaut und schön designt, Kartenauswahl des Ortes soll noch dazu kommen.
-- Transport-Bearbeitung:
-* Transportabschnitte bearbeiten
-* Transporte zusammen führen - Wie?
-* Transporte aufspalten 
-* Umschläge bearbeiten und zur Ansicht hinzufügen
-- Beobachtungen: noch nichts gemacht, Beobachtungseingabe ermöglichen wäre ein weiterer Ansatzpunkt
-- Datenabruf: noch nichts gemacht, in transporte_controller?
-- Authentifizierungssystem
-  - Öffentlich: Beobachtungseingabe, Datenabruf
-  - Eingeschränkt: Listen einlesen, Daten verändern
 
+**Transporte**
+- [x] Transportabschnitte bearbeiten
+- [ ] Transporte zusammenführen
+- [ ] Transporte aufspalten
+- [ ] Datenabruf, in transporte_controller?
+- [ ] Umschläge bearbeiten und zur Ansicht hinzufügen
 
-## Sonstiges
-- Deployment überlegen
+**CSV-Daten-Assistent**
+- [x] funktionsfähige Version
 
+**Anlagen**
+- [x] Kartenauswahl des Ortes
+- [ ] Suche in Karte zur einfachereren Orientierung
+- [ ] Anlagentyp (AKW, Brennelementefabrik, etc.)
 
+**Beobachtungen**
+- [ ] Eingabeformular
+- [ ] ...
 
+**Authentifizierungssystem**
+- [ ] Öffentlich: Beobachtungseingabe, Datenabruf
+- [ ] Eingeschränkt: Listen einlesen, Daten verändern
+
+**Sonstiges**
+- [x] Rudimentäre Eingangsseite
+- [ ] Deployment
