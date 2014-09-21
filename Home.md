@@ -8,29 +8,50 @@ Entwurf.pdf ist Datenmodellentwurf
 
 ## Funktionalitäten
 
-**Transporte**
+**Transporte - Bearbeitung**
 - [x] Transportabschnitte bearbeiten
+- [ ] Transportabschnitte besser grafisch darstellen (T)
+- [ ] Verkehrsträger- und Anlagenkategorie-Auswahl (I)
+- [ ] Stoffe, Stoffbezeichnung in Extra Tabelle (I)
 - [ ] Transporte zusammenführen
 - [ ] Transporte aufspalten
-- [ ] Datenabruf, in transporte_controller?
-- [ ] Umschläge bearbeiten und zur Ansicht hinzufügen
+- [ ] Umschläge (Terminal, Ort, Firma, ...) bearbeiten und zur Ansicht hinzufügen
+- [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto)
+- [ ] Quellenangabe zu Transporten hinzufügen
+
+** Transporte - Abruf **
+- [ ] Weiterer Controller für Transportdatenabruf nach frei auswählbaren Kriterien (I)
+- [ ] Kalenderdarstellung Transporte
+- [ ] Daten berechnen aus Transporten (z.B. Import / Export - Mengen aus Gronau)
+- [ ] Stoff-Filertung: Feld für alle Stoffe einführen
+- [ ] Seitenumbruch Transporte-Darstellung
+- [ ] Sortierung
 
 **CSV-Daten-Assistent**
 - [x] funktionsfähige Version
+- [ ] von Atomanlagen statt Anlagen sprechen, Bug bei URENCO/NL Eingabe.
+- [ ] Maßeinheiten und Umrechnung
+- [ ] Verbesserung Benutzer*innenoberfläche Anlagenzuordnung (T)
+  - automatische Ergänzung Anlageneingabe
 
 **Anlagen**
 - [x] Kartenauswahl des Ortes
 - [ ] Suche in Karte zur einfachereren Orientierung
 - [ ] Anlagentyp (AKW, Brennelementefabrik, etc.)
+- [ ] kleines Anlagenformular für Einlese-Anlagenerstellung
 
 **Beobachtungen**
 - [ ] Eingabeformular
-- [ ] ...
+- [ ] automatische Benachrichtigung von Beobachter*innen
+- [ ] Quelle von Beobachtungen speichern (öffentlich / nutzer*in)
 
 **Authentifizierungssystem**
 - [ ] Öffentlich: Beobachtungseingabe, Datenabruf
 - [ ] Eingeschränkt: Listen einlesen, Daten verändern
+- [ ] User und Rollen-Tabelle einrichten
 
 **Sonstiges**
 - [x] Rudimentäre Eingangsseite
+- [ ] Eingangsseite überarbeiten
 - [ ] Deployment
+- [ ] Tests
