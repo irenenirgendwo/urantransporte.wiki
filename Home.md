@@ -15,9 +15,9 @@ Entwurf.pdf ist Datenmodellentwurf
 - [ ] Stoffe, Stoffbezeichnung in Extra Tabelle (I)
 - [ ] Transporte zusammenführen
 - [ ] Transporte aufspalten
-- [ ] Umschläge (Terminal, Ort, Firma, ...) bearbeiten und zur Ansicht hinzufügen
+- [ ] Umschläge (Terminal, Ort, Firma, ...) bearbeiten und zur Ansicht hinzufügen (I)
 - [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto)
-- [ ] Quellenangabe zu Transporten hinzufügen
+- [ ] Quellenangabe zu Transporten hinzufügen (I)
 
 ** Transporte - Abruf **
 - [ ] Weiterer Controller für Transportdatenabruf nach frei auswählbaren Kriterien (I)
@@ -55,3 +55,17 @@ Entwurf.pdf ist Datenmodellentwurf
 - [ ] Eingangsseite überarbeiten
 - [ ] Deployment
 - [ ] Tests
+
+## Konstanten
+Verkehrsträger:
+ - LKW, Bahn, Schiff, Flugzeug
+Anlagen-Kategorien:
+- AKW
+- Urananreicherung
+- Brennelementefertigung
+- Konversionsanlage
+- Uranabbau
+- Atommülllager
+- Wiederaufarbeitung
+- Dummy (für ungenaue Daten, z.B. wissen nur das Frankreich)
+- Sonstiges
