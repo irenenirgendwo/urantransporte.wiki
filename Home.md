@@ -57,9 +57,10 @@ Entwurf.pdf ist Datenmodellentwurf
 - [ ] Tests
 
 ## Konstanten
-Verkehrsträger:
+**Verkehrsträger:
  - LKW, Bahn, Schiff, Flugzeug
-Anlagen-Kategorien:
+
+**Anlagen-Kategorien:
 - AKW
 - Urananreicherung
 - Brennelementefertigung
