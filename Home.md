@@ -19,7 +19,7 @@ Entwurf.pdf ist Datenmodellentwurf
 - [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto)
 - [ ] Quellenangabe zu Transporten hinzufügen (I)
 
-** Transporte - Abruf **
+**Transporte - Abruf**
 - [ ] Weiterer Controller für Transportdatenabruf nach frei auswählbaren Kriterien (I)
 - [ ] Kalenderdarstellung Transporte
 - [ ] Daten berechnen aus Transporten (z.B. Import / Export - Mengen aus Gronau)
@@ -57,10 +57,10 @@ Entwurf.pdf ist Datenmodellentwurf
 - [ ] Tests
 
 ## Konstanten
-**Verkehrsträger:
+**Verkehrsträger**
  - LKW, Bahn, Schiff, Flugzeug
 
-**Anlagen-Kategorien:
+**Anlagen-Kategorien**
 - AKW
 - Urananreicherung
 - Brennelementefertigung
