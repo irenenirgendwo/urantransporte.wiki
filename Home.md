@@ -29,16 +29,17 @@ Entwurf.pdf ist Datenmodellentwurf
 
 **CSV-Daten-Assistent**
 - [x] funktionsfähige Version
+- [x] Verbesserung Benutzer*innenoberfläche Anlagenzuordnung (T)
+- [ ] nur ein „Zuordnen“-Button, um alle Anlage auf einmal zuzuordnen
+- [ ] automatische Ergänzung Anlageneingabe
 - [ ] von Atomanlagen statt Anlagen sprechen, Bug bei URENCO/NL Eingabe.
 - [ ] Maßeinheiten und Umrechnung
-- [ ] Verbesserung Benutzer*innenoberfläche Anlagenzuordnung (T)
-  - automatische Ergänzung Anlageneingabe
 
 **Anlagen**
 - [x] Kartenauswahl des Ortes
+- [x] kleines Anlagenformular für Einlese-Anlagenerstellung
 - [ ] Suche in Karte zur einfachereren Orientierung
 - [ ] Anlagentyp (AKW, Brennelementefabrik, etc.)
-- [ ] kleines Anlagenformular für Einlese-Anlagenerstellung
 
 **Beobachtungen**
 - [ ] Eingabeformular
