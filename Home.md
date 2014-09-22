@@ -31,6 +31,7 @@ Entwurf.pdf ist Datenmodellentwurf
 - [x] funktionsfähige Version
 - [x] Verbesserung Benutzer*innenoberfläche Anlagenzuordnung (T)
 - [ ] nur ein „Zuordnen“-Button, um alle Anlage auf einmal zuzuordnen
+- [ ] neu erstellte Anlage automatisch auswählen
 - [ ] automatische Ergänzung Anlageneingabe
 - [ ] von Atomanlagen statt Anlagen sprechen, Bug bei URENCO/NL Eingabe.
 - [ ] Maßeinheiten und Umrechnung
