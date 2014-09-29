@@ -11,7 +11,7 @@ Entwurf.pdf ist Datenmodellentwurf
 **Transporte - Bearbeitung**
 - [x] Transportabschnitte bearbeiten
 - [ ] Transportabschnitte besser grafisch darstellen (T)
-- [ ] Verkehrsträger- und Anlagenkategorie-Auswahl (I)
+- [x] Verkehrsträger- und Anlagenkategorie-Auswahl (I)
 - [ ] Stoffe, Stoffbezeichnung in Extra Tabelle (I)
 - [ ] Transporte zusammenführen
 - [ ] Transporte aufspalten
