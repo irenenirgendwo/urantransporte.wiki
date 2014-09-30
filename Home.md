@@ -12,12 +12,12 @@ Entwurf.pdf ist Datenmodellentwurf
 - [x] Transportabschnitte bearbeiten
 - [ ] Transportabschnitte besser grafisch darstellen (T)
 - [x] Verkehrsträger- und Anlagenkategorie-Auswahl (I)
-- [ ] Stoffe, Stoffbezeichnung in Extra Tabelle (I)
+- [x] Stoffe, Stoffbezeichnung in Extra Tabelle (I)
 - [ ] Transporte zusammenführen
 - [ ] Transporte aufspalten
 - [ ] Umschläge (Terminal, Ort, Firma, ...) bearbeiten und zur Ansicht hinzufügen (I)
 - [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto)
-- [ ] Quellenangabe zu Transporten hinzufügen (I)
+- [x] Quellenangabe zu Transporten hinzufügen (I)
 
 **Transporte - Abruf**
 - [ ] Weiterer Controller für Transportdatenabruf nach frei auswählbaren Kriterien (I)
