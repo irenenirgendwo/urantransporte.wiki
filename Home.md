@@ -48,7 +48,7 @@ Entwurf.pdf ist Datenmodellentwurf
 - [ ] automatische Benachrichtigung von Beobachter*innen
 - [ ] Quelle von Beobachtungen speichern (öffentlich / nutzer*in)
 
-**Authentifizierungssystem**
+**Authentifizierungssystem (T)**
 - [ ] Öffentlich: Beobachtungseingabe, Datenabruf
 - [ ] Eingeschränkt: Listen einlesen, Daten verändern
 - [ ] User und Rollen-Tabelle einrichten
