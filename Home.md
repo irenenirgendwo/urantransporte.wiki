@@ -40,7 +40,7 @@ Entwurf.pdf ist Datenmodellentwurf
 - [x] Kartenauswahl des Ortes
 - [x] kleines Anlagenformular für Einlese-Anlagenerstellung
 - [ ] Suche in Karte zur einfachereren Orientierung
-- [ ] Anlagentyp (AKW, Brennelementefabrik, etc.)
+- [x] Anlagentyp (AKW, Brennelementefabrik, etc.)
 - [ ] Integration von http://www.atommuellreport.de/
 
 **Beobachtungen**
