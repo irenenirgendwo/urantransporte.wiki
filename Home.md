@@ -58,6 +58,7 @@ Entwurf.pdf ist Datenmodellentwurf
 - [ ] Eingangsseite überarbeiten
 - [ ] Deployment
 - [ ] Tests
+- [ ] SSL aktivieren
 
 ## Konstanten
 **Verkehrsträger**
