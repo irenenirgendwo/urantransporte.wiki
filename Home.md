@@ -24,7 +24,7 @@ Entwurf.pdf ist Datenmodellentwurf
 - [ ] Kalenderdarstellung Transporte
 - [ ] Daten berechnen aus Transporten (z.B. Import / Export - Mengen aus Gronau)
 - [ ] Stoff-Filertung: Feld für alle Stoffe einführen
-- [ ] Seitenumbruch Transporte-Darstellung
+- [x] Seitenumbruch Transporte-Darstellung
 - [ ] Sortierung
 
 **CSV-Daten-Assistent**
