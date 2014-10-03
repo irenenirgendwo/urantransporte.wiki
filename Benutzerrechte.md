@@ -1,3 +1,5 @@
+Vorschlag, noch nichts implementiert:
+
 **Administrator**
   * Benutzer verwalten
 
