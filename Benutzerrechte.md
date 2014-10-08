@@ -1,13 +1,11 @@
-Vorschlag, noch nichts implementiert:
+**Administrator (<code>admin</code>)**
+  * Benutzerverwaltung
 
-**Administrator**
-  * Benutzer verwalten
-
-**Redakteur**
+**Redakteur (<code>editor</code>)**
   * CSV-Dateien einlesen
   * Daten löschen
 
-**Benutzer**
+**Benutzer (<code>subscriber</code>)**
   * alle Daten einsehen
 
 **unangemeldet**
