@@ -1,12 +1,6 @@
 Welcome to the urantransporte wiki!
 
-##Datenmodelle / Datenbank: 
-Vorhanden, einzelne Beziehungen sind aber klärungs- bzw. ausbaufähig.
-Vorschlag das beim systematischen Ausbauen der Funktionalitäten zu machen.
-Entwurf.pdf ist Datenmodellentwurf
-- Datenbankmodell-Zeichnung machen und alles eintragen und jeweils aktuell halten für den Überblick
-
-## Funktionalitäten
+## Funktionalitäten / TODOs
 
 **Transporte - Bearbeitung**
 - [x] Transportabschnitte bearbeiten
@@ -63,3 +57,9 @@ Entwurf.pdf ist Datenmodellentwurf
 - [ ] Deployment
 - [ ] Tests
 - [ ] SSL aktivieren
+
+##Datenmodelle / Datenbank: 
+Vorhanden, einzelne Beziehungen sind aber klärungs- bzw. ausbaufähig.
+Vorschlag das beim systematischen Ausbauen der Funktionalitäten zu machen.
+Entwurf.pdf ist Datenmodellentwurf
+- Datenbankmodell-Zeichnung machen und alles eintragen und jeweils aktuell halten für den Überblick
