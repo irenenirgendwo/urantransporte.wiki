@@ -11,19 +11,22 @@ Entwurf.pdf ist Datenmodellentwurf
 **Transporte - Bearbeitung**
 - [x] Transportabschnitte bearbeiten
 - [ ] Transportabschnitte besser grafisch darstellen (T)
+- [ ] Transportabschnitte und Umschläge entsprechend des Ablaufs sortieren
 - [x] Verkehrsträger- und Anlagenkategorie-Auswahl (I)
 - [x] Stoffe, Stoffbezeichnung in Extra Tabelle (I)
-- [ ] Transporte zusammenführen
+- [ ] Transporte zusammenführen (geht beim Tabelleneinlesen schon)
 - [ ] Transporte aufspalten
-- [ ] Umschläge (Terminal, Ort, Firma, ...) bearbeiten und zur Ansicht hinzufügen (I)
+- [x] Umschläge (Terminal, Ort, Firma, ...) bearbeiten und zur Ansicht hinzufügen (I)
 - [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto)
 - [x] Quellenangabe zu Transporten hinzufügen (I)
+- [ ] Quellenangabe bei Transportdarstellung anzeigen (I)
 
 **Transporte - Abruf**
-- [ ] Weiterer Controller für Transportdatenabruf nach frei auswählbaren Kriterien (I)
+- [x] Weiterer Controller für Transportdatenabruf nach frei auswählbaren Kriterien (erste Version)
+- [ ] Verkehrsträger / Durchfahrtsorte-Eingabe ermöglichen
+- [ ] Anlagensuche ermöglichen
 - [ ] Kalenderdarstellung Transporte
 - [ ] Daten berechnen aus Transporten (z.B. Import / Export - Mengen aus Gronau)
-- [ ] Stoff-Filertung: Feld für alle Stoffe einführen
 - [x] Seitenumbruch Transporte-Darstellung
 - [ ] Sortierung
 
@@ -47,6 +50,7 @@ Entwurf.pdf ist Datenmodellentwurf
 - [ ] Eingabeformular
 - [ ] automatische Benachrichtigung von Beobachter*innen
 - [ ] Quelle von Beobachtungen speichern (öffentlich / nutzer*in)
+- [ ] Zuordnung von Beobachtungen zu Transportabschnitten
 
 **Authentifizierungssystem (T)**
 - [ ] Öffentlich: Beobachtungseingabe, Datenabruf
@@ -62,7 +66,7 @@ Entwurf.pdf ist Datenmodellentwurf
 
 ## Konstanten
 **Verkehrsträger**
- - LKW, Bahn, Schiff, Flugzeug
+ - LKW, Bahn, Schiff, Flugzeug, unbekannt
 
 **Anlagen-Kategorien**
 - AKW
