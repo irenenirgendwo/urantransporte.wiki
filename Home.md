@@ -41,10 +41,10 @@ Welcome to the urantransporte wiki!
 - [ ] Integration von http://www.atommuellreport.de/
 
 **Beobachtungen**
-- [ ] Eingabeformular
+- [ ] Eingabeformular, Fotos hochladen ermöglichen
 - [ ] automatische Benachrichtigung von Beobachter*innen
 - [ ] Quelle von Beobachtungen speichern (öffentlich / nutzer*in)
-- [ ] Zuordnung von Beobachtungen zu Transportabschnitten
+- [x] Zuordnung von Beobachtungen zu Transportabschnitten
 
 **Authentifizierungssystem (T)**
 - [ ] Öffentlich: Beobachtungseingabe, Datenabruf
