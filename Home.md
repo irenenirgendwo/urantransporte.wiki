@@ -40,6 +40,7 @@ Welcome to the urantransporte wiki!
 - [x] <s>Anlagentyp (AKW, Brennelementefabrik, etc.)</s>
 - [ ] Suche in Karte zur einfachereren Orientierung
 - [ ] Integration von http://www.atommuellreport.de/
+- [ ] Bei Suche auch nach Synonymen suchen
 
 **Beobachtungen**
 - [x] <s>Zuordnung von Beobachtungen zu Transportabschnitten</s>
