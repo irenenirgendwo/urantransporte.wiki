@@ -3,30 +3,31 @@ Welcome to the urantransporte wiki!
 ## Funktionalitäten / TODOs
 
 **Transporte - Bearbeitung**
-- [x] Transportabschnitte bearbeiten
+- [x] <s>Transportabschnitte bearbeiten</s>
+- [x] <s>Verkehrsträger- und Anlagenkategorie-Auswahl (I)</s>
+- [x] <s>Stoffe, Stoffbezeichnung in Extra Tabelle (I)</s>
+- [x] <s>Umschläge (Terminal, Ort, Firma, ...) bearbeiten und zur Ansicht hinzufügen (I)</s>
+- [x] <s>Quellenangabe zu Transporten hinzufügen (I)</s>
 - [ ] Transportabschnitte besser grafisch darstellen (T)
 - [ ] Transportabschnitte und Umschläge entsprechend des Ablaufs sortieren
-- [x] Verkehrsträger- und Anlagenkategorie-Auswahl (I)
-- [x] Stoffe, Stoffbezeichnung in Extra Tabelle (I)
 - [ ] Transporte zusammenführen (geht beim Tabelleneinlesen schon)
 - [ ] Transporte aufspalten
-- [x] Umschläge (Terminal, Ort, Firma, ...) bearbeiten und zur Ansicht hinzufügen (I)
 - [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto)
-- [x] Quellenangabe zu Transporten hinzufügen (I)
 - [ ] Quellenangabe bei Transportdarstellung anzeigen (I)
 
 **Transporte - Abruf**
-- [x] Weiterer Controller für Transportdatenabruf nach frei auswählbaren Kriterien (erste Version)
+- [x] <s>Weiterer Controller für Transportdatenabruf nach frei auswählbaren Kriterien (erste Version)</s>
+- [x] <s>Seitenumbruch Transporte-Darstellung</s>
 - [ ] Verkehrsträger / Durchfahrtsorte-Eingabe ermöglichen
 - [ ] Anlagensuche ermöglichen
 - [ ] Kalenderdarstellung Transporte
 - [ ] Daten berechnen aus Transporten (z.B. Import / Export - Mengen aus Gronau)
-- [x] Seitenumbruch Transporte-Darstellung
 - [ ] Sortierung
+- [ ] Wohnort eingeben und nahegelegene Transporte angezeigt kriegen (Startseite)
 
 **CSV-Daten-Assistent**
-- [x] funktionsfähige Version
-- [x] Verbesserung Benutzer*innenoberfläche Anlagenzuordnung (T)
+- [x] <s>funktionsfähige Version</s>
+- [x] <s>Verbesserung Benutzer*innenoberfläche Anlagenzuordnung (T)</s>
 - [ ] nur ein „Zuordnen“-Button, um alle Anlage auf einmal zuzuordnen
 - [ ] neu erstellte Anlage automatisch auswählen
 - [ ] automatische Ergänzung Anlageneingabe
@@ -34,26 +35,27 @@ Welcome to the urantransporte wiki!
 - [ ] Maßeinheiten und Umrechnung
 
 **Anlagen**
-- [x] Kartenauswahl des Ortes
-- [x] kleines Anlagenformular für Einlese-Anlagenerstellung
+- [x] <s>Kartenauswahl des Ortes</s>
+- [x] <s>kleines Anlagenformular für Einlese-Anlagenerstellung</s>
+- [x] <s>Anlagentyp (AKW, Brennelementefabrik, etc.)</s>
 - [ ] Suche in Karte zur einfachereren Orientierung
-- [x] Anlagentyp (AKW, Brennelementefabrik, etc.)
 - [ ] Integration von http://www.atommuellreport.de/
 
 **Beobachtungen**
+- [x] <s>Zuordnung von Beobachtungen zu Transportabschnitten</s>
 - [ ] Eingabeformular, Fotos hochladen ermöglichen
 - [ ] automatische Benachrichtigung von Beobachter*innen
 - [ ] Quelle von Beobachtungen speichern (öffentlich / nutzer*in)
-- [x] Zuordnung von Beobachtungen zu Transportabschnitten
 
 **Authentifizierungssystem (T)**
-- [ ] Öffentlich: Beobachtungseingabe, Datenabruf
-- [ ] Eingeschränkt: Listen einlesen, Daten verändern
-- [ ] User und Rollen-Tabelle einrichten
+- [x] <s>User und Rollen-Tabelle einrichten</s>
+- [x] <s>Berechtigungen setzen</s>
+- [ ] nur Links zu Seiten, die auch erlaubt sind
+- [ ] Rolle im Interface ändern können, ohne Sicherheitslücke einzubauen
 
 **Sonstiges**
-- [x] Rudimentäre Eingangsseite
-- [ ] Eingangsseite überarbeiten
+- [x] <s>Rudimentäre Eingangsseite</s>
+- [ ] Eingangsseite überarbeiten (T)
 - [ ] Deployment
 - [ ] Tests
 - [ ] SSL aktivieren
