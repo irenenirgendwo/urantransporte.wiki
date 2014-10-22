@@ -51,8 +51,9 @@ Welcome to the urantransporte wiki!
 **Schiffe**
 - [x] <s>Schiffe anlegen, anzeigen, bearbeiten</s>
 - [x] <s>aktuelle Position</s>
+- [x] <s>Übersichtskarte mit allen Schiffen</s>
 - [ ] Fahrtrichtung
-- [ ] Übersichtskarte mit allen Schiffen
+
 
 **Authentifizierungssystem (T)**
 - [x] <s>User und Rollen-Tabelle einrichten</s>
