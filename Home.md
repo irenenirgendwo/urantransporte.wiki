@@ -48,6 +48,12 @@ Welcome to the urantransporte wiki!
 - [ ] automatische Benachrichtigung von Beobachter*innen
 - [ ] Quelle von Beobachtungen speichern (öffentlich / nutzer*in)
 
+**Schiffe**
+- [x] <s>Schiffe anlegen, anzeigen, bearbeiten</s>
+- [x] <s>aktuelle Position</s>
+- [ ] Fahrtrichtung
+- [ ] Übersichtskarte mit allen Schiffen
+
 **Authentifizierungssystem (T)**
 - [x] <s>User und Rollen-Tabelle einrichten</s>
 - [x] <s>Berechtigungen setzen</s>
