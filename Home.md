@@ -10,8 +10,8 @@ Welcome to the urantransporte wiki!
 - [x] <s>Quellenangabe zu Transporten hinzufügen (I)</s>
 - [ ] Transportabschnitte besser grafisch darstellen (T)
 - [ ] Transportabschnitte und Umschläge entsprechend des Ablaufs sortieren
-- [ ] Transporte zusammenführen (geht beim Tabelleneinlesen schon)
-- [ ] Transporte aufspalten
+- [x] Transporte zusammenführen (geht beim Tabelleneinlesen schon)
+- [ ] Transporte aufspalten (Ist das wirklich notwendig? Ich denke da ist neuer Transport anlegen einfacher)
 - [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto)
 - [ ] Quellenangabe bei Transportdarstellung anzeigen (I)
 
