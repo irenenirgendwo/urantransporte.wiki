@@ -9,7 +9,7 @@ Welcome to the urantransporte wiki!
 - [x] <s>Umschläge (Terminal, Ort, Firma, ...) bearbeiten und zur Ansicht hinzufügen (I)</s>
 - [x] <s>Quellenangabe zu Transporten hinzufügen (I)</s>
 - [ ] Transportabschnitte besser grafisch darstellen (T)
-- [ ] Transportabschnitte und Umschläge entsprechend des Ablaufs sortieren
+- [x] Transportabschnitte und Umschläge entsprechend des Ablaufs sortieren
 - [x] Transporte zusammenführen (geht beim Tabelleneinlesen schon)
 - [ ] Transporte aufspalten (Ist das wirklich notwendig? Ich denke da ist neuer Transport anlegen einfacher)
 - [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto)
@@ -44,9 +44,9 @@ Welcome to the urantransporte wiki!
 
 **Beobachtungen**
 - [x] <s>Zuordnung von Beobachtungen zu Transportabschnitten</s>
-- [ ] Eingabeformular, Fotos hochladen ermöglichen
+- [x] <s>Eingabeformular, Fotos hochladen ermöglichen</s>
 - [ ] automatische Benachrichtigung von Beobachter*innen
-- [ ] Quelle von Beobachtungen speichern (öffentlich / nutzer*in)
+- [x] <s>Quelle von Beobachtungen speichern (öffentlich "Formular"/ nutzer*in)</s>
 
 **Schiffe**
 - [x] <s>Schiffe anlegen, anzeigen, bearbeiten</s>
