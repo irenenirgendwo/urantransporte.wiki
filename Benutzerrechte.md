@@ -1,4 +1,4 @@
-aktueller Stand:
+gewünschter Stand:
 
 **Administrator (<code>admin</code>)**
   * Benutzerverwaltung
@@ -10,7 +10,8 @@ aktueller Stand:
   * Daten erstellen
 
 **Benutzer (<code>subscriber</code>)**
+  * eigene Beobachtungen
 
 **unangemeldet**
   * Beobachtungen melden
-  * alle Daten einsehen
+  * Transportdaten ohne Beobachtungen (über Abfrage), Anlagen einsehen
