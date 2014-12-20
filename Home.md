@@ -1,6 +1,17 @@
 Welcome to the urantransporte wiki!
 
 ## Funktionalitäten / TODOs
+Aktualisierung Dezember-Treffen
+
+**Allgemein**
+- [ ] Meldungen nur oben anzeigen (alle Views)
+
+**CSV-Daten-Assistent**
+- [ ] nur ein „Zuordnen“-Button, um alle Anlage auf einmal zuzuordnen
+- [ ] neu erstellte Anlage automatisch auswählen
+- [ ] automatische Ergänzung Anlageneingabe
+- [ ] von Atomanlagen statt Anlagen sprechen
+- [ ] Maßeinheiten und Umrechnung
 
 **Transporte - Bearbeitung**
 - [x] <s>Transportabschnitte bearbeiten</s>
@@ -25,22 +36,14 @@ Welcome to the urantransporte wiki!
 - [ ] Sortierung
 - [ ] Wohnort eingeben und nahegelegene Transporte angezeigt kriegen (Startseite)
 
-**CSV-Daten-Assistent**
-- [x] <s>funktionsfähige Version</s>
-- [x] <s>Verbesserung Benutzer*innenoberfläche Anlagenzuordnung (T)</s>
-- [ ] nur ein „Zuordnen“-Button, um alle Anlage auf einmal zuzuordnen
-- [ ] neu erstellte Anlage automatisch auswählen
-- [ ] automatische Ergänzung Anlageneingabe
-- [ ] von Atomanlagen statt Anlagen sprechen, Bug bei URENCO/NL Eingabe.
-- [ ] Maßeinheiten und Umrechnung
 
 **Anlagen**
-- [x] <s>Kartenauswahl des Ortes</s>
-- [x] <s>kleines Anlagenformular für Einlese-Anlagenerstellung</s>
-- [x] <s>Anlagentyp (AKW, Brennelementefabrik, etc.)</s>
-- [ ] Suche in Karte zur einfachereren Orientierung
+- [ ] Buttons zu hoch
+- [ ] Ort-Textfeld in Orte, 
+- [ ] Adresse + PLZ löschen (auch aus Modell und Datenbank)
 - [ ] Integration von http://www.atommuellreport.de/
 - [ ] Bei Suche auch nach Synonymen suchen
+- [ ] Parameteranzeige raus (edit)
 
 **Beobachtungen**
 - [x] <s>Zuordnung von Beobachtungen zu Transportabschnitten</s>
