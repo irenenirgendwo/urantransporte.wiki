@@ -10,20 +10,19 @@ Aktualisierung Dezember-Treffen
 **Allgemein**
 - [ ] Meldungen nur oben anzeigen (alle Views)
 
-** Orte-Eingabe-Formular **
+**Orte-Eingabe-Formular**
 - [ ] Textfeld für Ortsname
 - [ ] Button für Ort auf Karte suchen
 - [ ] bei Speichern Ortsname und Koordinaten updaten
   - [ ] Wenn nur Koordinaten und kein Name eingegeben wurde, Namen automatisch zuordnen
--- Wenn weder Koordinate neu eingegeben noch gespeichert, Koordinate nach Ortsnamen automatisch suchen (Irene)
--- Was bei mehreren gefundenen Orten?
--- Was bei nicht gefundenen Orten?
-Öffentlichkeit: Ort abspeichern ohne Koordinaten
-Admins: Auswahlfenster für Or t 
+  - [ ] Wenn weder Koordinate neu eingegeben noch gespeichert, Koordinate nach Ortsnamen automatisch suchen (Irene)
+  - [ ] Was bei mehreren gefundenen Orten? /  Was bei nicht gefundenen Orten
+    - [ ] Öffentlichkeit: Ort abspeichern ohne Koordinaten
+    - [ ] Admins: Auswahlfenster für Or t 
 
-Orte
-Orts-Constraint beim Abspeichern darf Name nicht leer sein (before_save o.ä.)
-evtl geokit-nominatem einbauen
+**Orte**
+- [ ] Orts-Constraint beim Abspeichern darf Name nicht leer sein (before_save o.ä.)
+- [ ] evtl geokit-nominatem einbauen (Ortssuche noch nicht optimal)
 
 
 **CSV-Daten-Assistent**
