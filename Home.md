@@ -65,30 +65,28 @@ Aktualisierung Dezember-Treffen
 - [ ] Parameteranzeige raus (edit)
 
 **Beobachtungen**
-- [x] <s>Zuordnung von Beobachtungen zu Transportabschnitten</s>
-- [x] <s>Eingabeformular, Fotos hochladen ermöglichen</s>
 - [ ] automatische Benachrichtigung von Beobachter*innen
-- [x] <s>Quelle von Beobachtungen speichern (öffentlich "Formular"/ nutzer*in)</s>
-
-**Schiffe**
-- [x] <s>Schiffe anlegen, anzeigen, bearbeiten</s>
-- [x] <s>aktuelle Position</s>
-- [x] <s>Übersichtskarte mit allen Schiffen</s>
-- [ ] Fahrtrichtung
-
 
 **Authentifizierungssystem (T)**
-- [x] <s>User und Rollen-Tabelle einrichten</s>
-- [x] <s>Berechtigungen setzen</s>
+- [ ] Berechtigungen setzen nach neuem Konzpt
 - [ ] nur Links zu Seiten, die auch erlaubt sind
 - [ ] Rolle im Interface ändern können, ohne Sicherheitslücke einzubauen
+- [ ] Mit Benutzer*innennamen anmelden können
+- [ ] Rolle ändern bei Benutzer*innen-Verwaltung (auch *innen nennen)
+- [ ] Löschen-Button auf erster Seite der Benutzer*innenverwaltung weg
 
 **Sonstiges**
-- [x] <s>Rudimentäre Eingangsseite</s>
 - [ ] Eingangsseite überarbeiten (T)
 - [ ] Deployment
 - [ ] Tests
 - [ ] SSL aktivieren
+
+##Ideen für nächste Version##
+
+**Schiffe**
+- [ ] Fahrtrichtung
+
+
 
 ##Datenmodelle / Datenbank: 
 Vorhanden, einzelne Beziehungen sind aber klärungs- bzw. ausbaufähig.
