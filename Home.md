@@ -11,10 +11,10 @@ Aktualisierung Dezember-Treffen
 - [ ] Meldungen nur oben anzeigen (alle Views)
 
 ** Orte-Eingabe-Formular **
-- Textfeld für Ortsname
-- Button für Ort auf Karte suchen
-- bei Speichern Ortsname und Koordinaten updaten
--- Wenn nur Koordinaten und kein Name eingegeben wurde, Namen automatisch zuordnen
+- [ ] Textfeld für Ortsname
+- [ ] Button für Ort auf Karte suchen
+- [ ] bei Speichern Ortsname und Koordinaten updaten
+  - [ ] Wenn nur Koordinaten und kein Name eingegeben wurde, Namen automatisch zuordnen
 -- Wenn weder Koordinate neu eingegeben noch gespeichert, Koordinate nach Ortsnamen automatisch suchen (Irene)
 -- Was bei mehreren gefundenen Orten?
 -- Was bei nicht gefundenen Orten?
