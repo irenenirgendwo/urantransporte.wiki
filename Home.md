@@ -1,7 +1,7 @@
 Welcome to the urantransporte wiki!
 
 ## TODOs
-Aktualisierung Dezember-Treffen
+Aktualisierung aus der Besprechung im Dezember
 
 **Wichtig**
 - [ ] Orte Übersicht
@@ -10,6 +10,10 @@ Aktualisierung Dezember-Treffen
 **Allgemein**
 - [ ] Meldungen nur oben anzeigen (alle Views)
 - [ ] Dokumentation überlegen
+- [ ] Eingangsseite überarbeiten (T)
+- [ ] Deployment
+- [ ] Tests
+- [ ] SSL aktivieren
 
 **Orte-Eingabe-Formular**
 - [ ] Textfeld für Ortsname
@@ -48,7 +52,6 @@ Aktualisierung Dezember-Treffen
 - [ ] Buttons zu hoch
 - [ ] Ort-Textfeld in Orte, 
 - [ ] Adresse + PLZ löschen (auch aus Modell und Datenbank)
-- [ ] Integration von http://www.atommuellreport.de/
 - [ ] Bei Suche auch nach Synonymen suchen
 - [ ] Parameteranzeige raus (edit)
 
@@ -63,12 +66,6 @@ Aktualisierung Dezember-Treffen
 - [ ] Rolle ändern bei Benutzer*innen-Verwaltung (auch *innen nennen)
 - [ ] Löschen-Button auf erster Seite der Benutzer*innenverwaltung weg
 
-**Sonstiges**
-- [ ] Eingangsseite überarbeiten (T)
-- [ ] Deployment
-- [ ] Tests
-- [ ] SSL aktivieren
-
 ##Ideen für nächste Version##
 
 **Schiffe**
@@ -77,6 +74,9 @@ Aktualisierung Dezember-Treffen
 **Transporte**
 - [ ] Transporte aufspalten (Ist das wirklich notwendig? Ich denke da ist neuer Transport anlegen einfacher)
 - [ ] Daten berechnen aus Transporten (z.B. Import / Export - Mengen aus Gronau)
+
+**Anlagen**
+- [ ] Integration von http://www.atommuellreport.de/
 
 ##Datenmodelle / Datenbank: 
 Vorhanden, einzelne Beziehungen sind aber klärungs- bzw. ausbaufähig.
