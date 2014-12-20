@@ -13,9 +13,9 @@ Aktualisierung Dezember-Treffen
 **Orte-Eingabe-Formular**
 - [ ] Textfeld für Ortsname
 - [ ] Button für Ort auf Karte suchen
-- [ ] bei Speichern Ortsname und Koordinaten updaten
+- [ ] bei Speichern Ortsname und Koordinaten updaten (Irene)
   - [ ] Wenn nur Koordinaten und kein Name eingegeben wurde, Namen automatisch zuordnen
-  - [ ] Wenn weder Koordinate neu eingegeben noch gespeichert, Koordinate nach Ortsnamen automatisch suchen (Irene)
+  - [ ] Wenn weder Koordinate neu eingegeben noch gespeichert, Koordinate nach Ortsnamen automatisch suchen 
   - [ ] Was bei mehreren gefundenen Orten? /  Was bei nicht gefundenen Orten
     - [ ] Öffentlichkeit: Ort abspeichern ohne Koordinaten
     - [ ] Admins: Auswahlfenster für Or t 
@@ -23,7 +23,6 @@ Aktualisierung Dezember-Treffen
 **Orte**
 - [ ] Orts-Constraint beim Abspeichern darf Name nicht leer sein (before_save o.ä.)
 - [ ] evtl geokit-nominatem einbauen (Ortssuche noch nicht optimal)
-
 
 **CSV-Daten-Assistent**
 - [ ] nur ein „Zuordnen“-Button, um alle Anlage auf einmal zuzuordnen
@@ -33,28 +32,17 @@ Aktualisierung Dezember-Treffen
 - [ ] Maßeinheiten und Umrechnung
 
 **Transporte - Bearbeitung**
-- [x] <s>Transportabschnitte bearbeiten</s>
-- [x] <s>Verkehrsträger- und Anlagenkategorie-Auswahl (I)</s>
-- [x] <s>Stoffe, Stoffbezeichnung in Extra Tabelle (I)</s>
-- [x] <s>Umschläge (Terminal, Ort, Firma, ...) bearbeiten und zur Ansicht hinzufügen (I)</s>
-- [x] <s>Quellenangabe zu Transporten hinzufügen (I)</s>
-- [ ] Transportabschnitte besser grafisch darstellen (T)
-- [x] Transportabschnitte und Umschläge entsprechend des Ablaufs sortieren
-- [x] Transporte zusammenführen (geht beim Tabelleneinlesen schon)
-- [ ] Transporte aufspalten (Ist das wirklich notwendig? Ich denke da ist neuer Transport anlegen einfacher)
+- [ ] Transportabschnittsanzeige weg, 
+- [ ] Darstellugn von Beobachtungen (nur für redakteuer*innen) und Durchfahrtsorten in Transportanzeige 
+- [ ] Transportabschnitte und Umschläge entsprechend des Ablaufs sortieren (Korrektur)
 - [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto)
 - [ ] Quellenangabe bei Transportdarstellung anzeigen (I)
 
 **Transporte - Abruf**
-- [x] <s>Weiterer Controller für Transportdatenabruf nach frei auswählbaren Kriterien (erste Version)</s>
-- [x] <s>Seitenumbruch Transporte-Darstellung</s>
 - [ ] Verkehrsträger / Durchfahrtsorte-Eingabe ermöglichen
 - [ ] Anlagensuche ermöglichen
-- [ ] Kalenderdarstellung Transporte
-- [ ] Daten berechnen aus Transporten (z.B. Import / Export - Mengen aus Gronau)
-- [ ] Sortierung
+- [ ] Kalenderdarstellung Transporte verschönern (Tim)
 - [ ] Wohnort eingeben und nahegelegene Transporte angezeigt kriegen (Startseite)
-
 
 **Anlagen**
 - [ ] Buttons zu hoch
@@ -84,9 +72,11 @@ Aktualisierung Dezember-Treffen
 ##Ideen für nächste Version##
 
 **Schiffe**
-- [ ] Fahrtrichtung
+- [ ] Fahrtrichtung von Schiffen
 
-
+**Transporte**
+- [ ] Transporte aufspalten (Ist das wirklich notwendig? Ich denke da ist neuer Transport anlegen einfacher)
+- [ ] Daten berechnen aus Transporten (z.B. Import / Export - Mengen aus Gronau)
 
 ##Datenmodelle / Datenbank: 
 Vorhanden, einzelne Beziehungen sind aber klärungs- bzw. ausbaufähig.
