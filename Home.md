@@ -9,6 +9,7 @@ Aktualisierung Dezember-Treffen
 
 **Allgemein**
 - [ ] Meldungen nur oben anzeigen (alle Views)
+- [ ] Dokumentation überlegen
 
 **Orte-Eingabe-Formular**
 - [ ] Textfeld für Ortsname
@@ -39,7 +40,6 @@ Aktualisierung Dezember-Treffen
 - [ ] Quellenangabe bei Transportdarstellung anzeigen (I)
 
 **Transporte - Abruf**
-- [ ] Verkehrsträger / Durchfahrtsorte-Eingabe ermöglichen
 - [ ] Anlagensuche ermöglichen
 - [ ] Kalenderdarstellung Transporte verschönern (Tim)
 - [ ] Wohnort eingeben und nahegelegene Transporte angezeigt kriegen (Startseite)
