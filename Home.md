@@ -4,7 +4,7 @@ Welcome to the urantransporte wiki!
 Aktualisierung aus der Besprechung im Dezember
 
 **Wichtig**
-- [ ] Orte Übersicht
+- [x] Orte Übersicht
 - [ ] Orte-Änderungen
 
 **Allgemein**
@@ -28,6 +28,8 @@ Aktualisierung aus der Besprechung im Dezember
 **Orte**
 - [ ] Orts-Constraint beim Abspeichern darf Name nicht leer sein (before_save o.ä.)
 - [ ] evtl geokit-nominatem einbauen (Ortssuche noch nicht optimal)
+- [ ] Orte-Suche mit Pattern (also "Gronau" soll auch "Gronau (Westf)" finden
+- [ ] Löschen von Orten überlegen
 
 **CSV-Daten-Assistent**
 - [ ] nur ein „Zuordnen“-Button, um alle Anlage auf einmal zuzuordnen
