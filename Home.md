@@ -53,7 +53,6 @@ Aktualisierung aus der Besprechung im Dezember
 **Anlagen**
 - [ ] Anlagen zusammenführen
 - [ ] Ort-Textfeld in Orte, 
-- [ ] Adresse + PLZ löschen (auch aus Modell und Datenbank)
 - [ ] Bei Suche auch nach Synonymen suchen
 
 **Beobachtungen**
