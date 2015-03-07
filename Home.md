@@ -16,14 +16,16 @@ Aktualisierung aus der Besprechung im Dezember
 - [ ] SSL aktivieren
 
 **Orte-Eingabe-Formular**
-- [ ] Textfeld für Ortsname
+Vorhanden bei: Anlagenerzeugung, Umschlagsorterzeugung, Beobachtung
+Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
+- [x] Textfeld für Ortsname
 - [ ] Button für Ort auf Karte suchen
 - [ ] bei Speichern Ortsname und Koordinaten updaten (Irene)
-  - [ ] Wenn nur Koordinaten und kein Name eingegeben wurde, Namen automatisch zuordnen
-  - [ ] Wenn weder Koordinate neu eingegeben noch gespeichert, Koordinate nach Ortsnamen automatisch suchen 
+  - [x] Wenn nur Koordinaten und kein Name eingegeben wurde, Namen automatisch zuordnen
+  - [x] Wenn weder Koordinate neu eingegeben noch gespeichert, Koordinate nach Ortsnamen automatisch suchen 
   - [ ] Was bei mehreren gefundenen Orten? /  Was bei nicht gefundenen Orten
     - [ ] Öffentlichkeit: Ort abspeichern ohne Koordinaten
-    - [ ] Admins: Auswahlfenster für Or t 
+    - [ ] Admins: Auswahlfenster für Ort 
 
 **Orte**
 - [ ] Orts-Constraint beim Abspeichern darf Name nicht leer sein (before_save o.ä.)
