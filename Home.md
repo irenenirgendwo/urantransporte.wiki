@@ -46,10 +46,10 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 
 **Transporte - Bearbeitung**
 - [ ] Transportabschnittsanzeige weg, 
-- [ ] Darstellugn von Beobachtungen (nur für redakteuer*innen) und Durchfahrtsorten in Transportanzeige 
+- [ ] Darstellung von Beobachtungen (nur für Redakteuer*innen) und Durchfahrtsorten in Transportanzeige 
 - [ ] Transportabschnitte und Umschläge entsprechend des Ablaufs sortieren (Korrektur)
 - [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto)
-- [ ] Quellenangabe bei Transportdarstellung anzeigen (I)
+- [x] Quellenangabe bei Transportdarstellung anzeigen (I)
 
 **Transporte - Abruf**
 - [ ] Anlagensuche ermöglichen
