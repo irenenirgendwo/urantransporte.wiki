@@ -51,11 +51,10 @@ Aktualisierung aus der Besprechung im Dezember
 - [ ] Wohnort eingeben und nahegelegene Transporte angezeigt kriegen (Startseite)
 
 **Anlagen**
-- [ ] Buttons zu hoch
+- [ ] Anlagen zusammenführen
 - [ ] Ort-Textfeld in Orte, 
 - [ ] Adresse + PLZ löschen (auch aus Modell und Datenbank)
 - [ ] Bei Suche auch nach Synonymen suchen
-- [ ] Parameteranzeige raus (edit)
 
 **Beobachtungen**
 - [ ] automatische Benachrichtigung von Beobachter*innen
