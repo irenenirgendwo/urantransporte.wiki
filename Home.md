@@ -23,9 +23,13 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 - [ ] bei Speichern Ortsname und Koordinaten updaten (Irene)
   - [x] Wenn nur Koordinaten und kein Name eingegeben wurde, Namen automatisch zuordnen
   - [x] Wenn weder Koordinate neu eingegeben noch gespeichert, Koordinate nach Ortsnamen automatisch suchen 
-  - [ ] Was bei mehreren gefundenen Orten? /  Was bei nicht gefundenen Orten
+  - [x] Was bei mehreren gefundenen Orten?
+    - [x] Öffentlichkeit (nur Beobachtungen): Ort abspeichern ohne Koordinaten (bitte testen)
+    - [x] Admins: Auswahlfenster für Ort 
+  - [ ] Was bei nicht gefundenen Orten?
     - [ ] Öffentlichkeit: Ort abspeichern ohne Koordinaten
-    - [ ] Admins: Auswahlfenster für Ort 
+    - [ ] Admins: Ortseingabefenster für neuen Ort (nochmal überarbeiten)
+
 
 **Orte**
 - [ ] Orts-Constraint beim Abspeichern darf Name nicht leer sein (before_save o.ä.)
