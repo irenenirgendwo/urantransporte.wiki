@@ -34,7 +34,7 @@ Aktualisierung aus der Besprechung im Dezember
 **CSV-Daten-Assistent**
 - [ ] nur ein „Zuordnen“-Button, um alle Anlage auf einmal zuzuordnen
 - [ ] neu erstellte Anlage automatisch auswählen
-- [ ] automatische Ergänzung Anlageneingabe
+- [ ] bei Anlagen-Erstellung: Unbekannt als default
 - [ ] von Atomanlagen statt Anlagen sprechen
 - [ ] Maßeinheiten und Umrechnung
 
