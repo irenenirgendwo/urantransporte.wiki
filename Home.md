@@ -67,8 +67,8 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 **Authentifizierungssystem (T)**
 - [ ] Berechtigungen setzen nach neuem Konzpt
 - [ ] nur Links zu Seiten, die auch erlaubt sind
-- [ ] Rolle im Interface ändern können, ohne Sicherheitslücke einzubauen
-- [ ] Mit Benutzer*innennamen anmelden können
+- [x] Rolle im Interface ändern können, ohne Sicherheitslücke einzubauen (hoffentlich...)
+- [x] Mit Benutzer*innennamen anmelden können
 - [ ] Rolle ändern bei Benutzer*innen-Verwaltung (auch *innen nennen)
 - [ ] Löschen-Button auf erster Seite der Benutzer*innenverwaltung weg
 
