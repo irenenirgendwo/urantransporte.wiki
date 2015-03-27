@@ -65,12 +65,11 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 - [ ] automatische Benachrichtigung von Beobachter*innen
 
 **Authentifizierungssystem (T)**
-- [ ] Berechtigungen setzen nach neuem Konzpt
-- [ ] nur Links zu Seiten, die auch erlaubt sind
+- [ ] Berechtigungen setzen nach neuem Konzpt [alle aufpassen, dass keine Fehler mehr]
+- [ ] nur Links zu Seiten, die auch erlaubt sind [alle aufpassen]
 - [x] Rolle im Interface ändern können, ohne Sicherheitslücke einzubauen (hoffentlich...)
 - [x] Mit Benutzer*innennamen anmelden können
-- [ ] Rolle ändern bei Benutzer*innen-Verwaltung (auch *innen nennen)
-- [ ] Löschen-Button auf erster Seite der Benutzer*innenverwaltung weg
+- [x] Rolle ändern bei Benutzer*innen-Verwaltung (auch *innen nennen)
 
 ##Ideen für nächste Version##
 
