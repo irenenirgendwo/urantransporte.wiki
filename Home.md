@@ -1,18 +1,14 @@
 Welcome to the urantransporte wiki!
 
 ## TODOs
-Aktualisierung aus der Besprechung im Dezember
-
-**Wichtig**
-- [x] Orte Übersicht
-- [ ] Orte-Änderungen
+Aktualisierung aus der Besprechung im März
 
 **Allgemein**
 - [ ] Meldungen nur oben anzeigen (alle Views)
-- [ ] Dokumentation überlegen
+- [ ] Dokumentation überlegen [1.1]
 - [ ] Eingangsseite überarbeiten (T)
 - [ ] Deployment
-- [ ] Tests
+- [ ] Tests [1.1]
 - [ ] SSL aktivieren
 
 **Orte-Eingabe-Formular**
@@ -38,38 +34,32 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 - [ ] Löschen von Orten überlegen
 
 **CSV-Daten-Assistent**
-- [ ] nur ein „Zuordnen“-Button, um alle Anlage auf einmal zuzuordnen
-- [ ] neu erstellte Anlage automatisch auswählen
-- [ ] bei Anlagen-Erstellung: Unbekannt als default
+- [ ] nur ein „Zuordnen“-Button, um alle Anlage auf einmal zuzuordnen [1.1]
+- [ ] neu erstellte Anlage automatisch auswählen [1.1]
+- [ ] bei Anlagen-Erstellung: Unbekannt als default [1.1]
 - [ ] von Atomanlagen statt Anlagen sprechen
 - [ ] Maßeinheiten und Umrechnung
 
 **Transporte - Bearbeitung**
-- [ ] Transportabschnittsanzeige weg, 
+- [ ] Transportabschnittsanzeige weg, alles auf eine Seite (halb umgesetzt)
 - [ ] Darstellung von Beobachtungen (nur für Redakteuer*innen) und Durchfahrtsorten in Transportanzeige 
 - [ ] Transportabschnitte und Umschläge entsprechend des Ablaufs sortieren (Korrektur)
 - [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto)
 - [x] Quellenangabe bei Transportdarstellung anzeigen (I)
 
 **Transporte - Abruf**
-- [ ] Anlagensuche ermöglichen
 - [ ] Kalenderdarstellung Transporte verschönern (Tim)
 - [ ] Wohnort eingeben und nahegelegene Transporte angezeigt kriegen (Startseite)
+- [ ] Auswahl Start/Ziel-Anlage verbessern [1.1]
 
 **Anlagen**
-- [ ] Anlagen zusammenführen
-- [ ] Ort-Textfeld in Orte, 
+- [ ] Anlagen zusammenführen [1.1]
+- [x] Ort-Textfeld in Orte, 
 - [ ] Bei Suche auch nach Synonymen suchen
 
 **Beobachtungen**
-- [ ] automatische Benachrichtigung von Beobachter*innen
+- [ ] automatische Benachrichtigung von Beobachter*innen [1.1]
 
-**Authentifizierungssystem (T)**
-- [ ] Berechtigungen setzen nach neuem Konzpt [alle aufpassen, dass keine Fehler mehr]
-- [ ] nur Links zu Seiten, die auch erlaubt sind [alle aufpassen]
-- [x] Rolle im Interface ändern können, ohne Sicherheitslücke einzubauen (hoffentlich...)
-- [x] Mit Benutzer*innennamen anmelden können
-- [x] Rolle ändern bei Benutzer*innen-Verwaltung (auch *innen nennen)
 
 ##Ideen für nächste Version##
 
