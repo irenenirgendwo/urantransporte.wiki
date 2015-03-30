@@ -5,10 +5,8 @@ Aktualisierung aus der Besprechung im März
 
 **Allgemein**
 - [ ] Meldungen nur oben anzeigen (alle Views)
-- [ ] Dokumentation überlegen [1.1]
 - [ ] Eingangsseite überarbeiten (T)
 - [ ] Deployment
-- [ ] Tests [1.1]
 - [ ] SSL aktivieren
 
 **Orte-Eingabe-Formular**
@@ -34,9 +32,6 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 - [ ] Löschen von Orten überlegen
 
 **CSV-Daten-Assistent**
-- [ ] nur ein „Zuordnen“-Button, um alle Anlage auf einmal zuzuordnen [1.1]
-- [ ] neu erstellte Anlage automatisch auswählen [1.1]
-- [ ] bei Anlagen-Erstellung: Unbekannt als default [1.1]
 - [ ] von Atomanlagen statt Anlagen sprechen
 - [ ] Maßeinheiten und Umrechnung
 
@@ -50,18 +45,21 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 **Transporte - Abruf**
 - [ ] Kalenderdarstellung Transporte verschönern (Tim)
 - [ ] Wohnort eingeben und nahegelegene Transporte angezeigt kriegen (Startseite)
-- [ ] Auswahl Start/Ziel-Anlage verbessern [1.1]
 
 **Anlagen**
-- [ ] Anlagen zusammenführen [1.1]
 - [x] Ort-Textfeld in Orte, 
 - [ ] Bei Suche auch nach Synonymen suchen
 
-**Beobachtungen**
-- [ ] automatische Benachrichtigung von Beobachter*innen [1.1]
-
 
 ##Ideen für nächste Version##
+
+**Allgemein**
+- [ ] Dokumentation überlegen
+- [ ] Tests
+
+**CSV-Daten-Assistent**
+- [ ] nur ein „Zuordnen“-Button, um alle Anlage auf einmal zuzuordnen
+- [ ] neu erstellte Anlage automatisch auswählen
 
 **Schiffe**
 - [ ] Fahrtrichtung von Schiffen
@@ -69,9 +67,14 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 **Transporte**
 - [ ] Transporte aufspalten (Ist das wirklich notwendig? Ich denke da ist neuer Transport anlegen einfacher)
 - [ ] Daten berechnen aus Transporten (z.B. Import / Export - Mengen aus Gronau)
+- [ ] Abruf: Auswahl Start/Ziel-Anlage verbessern
 
 **Anlagen**
+- [ ] Anlagen zusammenführen
 - [ ] Integration von http://www.atommuellreport.de/
+
+**Beobachtungen**
+- [ ] automatische Benachrichtigung von Beobachter*innen
 
 ##Datenmodelle / Datenbank: 
 Vorhanden, einzelne Beziehungen sind aber klärungs- bzw. ausbaufähig.
