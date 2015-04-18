@@ -37,8 +37,9 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 - [ ] Maßeinheiten und Umrechnung
 
 **Transporte - Bearbeitung**
-- [ ] Transportabschnittsanzeige weg, alles auf eine Seite (halb umgesetzt)
-- [ ] Darstellung von Beobachtungen (nur für Redakteuer*innen) und Durchfahrtsorten in Transportanzeige (aktuell: verlinkt)
+- [x] Transportabschnittsanzeige weg, alles auf eine Seite 
+- [ ] Darstellung von Beobachtungen (nur für Redakteuer*innen) und Durchfahrtsorten in Transportanzeige (aktuell: verlinkt, ausreichend?)
+- [ ] Darstellung von mehr Infos zu den Punkten auf der Karte bei drüber fahren (evtl. Beobachtungsbild o.ä.)
 - [ ] Transportabschnitte und Umschläge entsprechend des Ablaufs sortieren (Korrektur)
 - [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto) (I)
 - [x] Quellenangabe bei Transportdarstellung anzeigen (I)
