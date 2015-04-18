@@ -13,7 +13,7 @@ Aktualisierung aus der Besprechung im März
 Vorhanden bei: Anlagenerzeugung, Umschlagsorterzeugung, Beobachtung
 Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 - [x] Textfeld für Ortsname
-- [ ] Button für Ort auf Karte suchen
+- [x] Button für Ort auf Karte suchen
 - [ ] bei Speichern Ortsname und Koordinaten updaten (Irene)
   - [x] Wenn nur Koordinaten und kein Name eingegeben wurde, Namen automatisch zuordnen
   - [x] Wenn weder Koordinate neu eingegeben noch gespeichert, Koordinate nach Ortsnamen automatisch suchen 
@@ -21,7 +21,7 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
     - [x] Öffentlichkeit (nur Beobachtungen): Ort abspeichern ohne Koordinaten (bitte testen)
     - [x] Admins: Auswahlfenster für Ort 
   - [ ] Was bei nicht gefundenen Orten?
-    - [ ] Öffentlichkeit: Ort abspeichern ohne Koordinaten
+    - [x] Öffentlichkeit: Ort abspeichern ohne Koordinaten
     - [ ] Admins: Ortseingabefenster für neuen Ort (nochmal überarbeiten)
 
 
@@ -30,6 +30,7 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 - [ ] evtl geokit-nominatem einbauen (Ortssuche noch nicht optimal)
 - [ ] Orte-Suche mit Pattern (also "Gronau" soll auch "Gronau (Westf)" finden
 - [ ] Löschen von Orten überlegen
+  - [ ] evtl. Bereinigen der Orte (d.h. automatisches Löschen aller nicht-referenzierten Orte)
 
 **CSV-Daten-Assistent**
 - [ ] von Atomanlagen statt Anlagen sprechen
@@ -37,9 +38,9 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 
 **Transporte - Bearbeitung**
 - [ ] Transportabschnittsanzeige weg, alles auf eine Seite (halb umgesetzt)
-- [ ] Darstellung von Beobachtungen (nur für Redakteuer*innen) und Durchfahrtsorten in Transportanzeige 
+- [ ] Darstellung von Beobachtungen (nur für Redakteuer*innen) und Durchfahrtsorten in Transportanzeige (aktuell: verlinkt)
 - [ ] Transportabschnitte und Umschläge entsprechend des Ablaufs sortieren (Korrektur)
-- [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto)
+- [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto) (I)
 - [x] Quellenangabe bei Transportdarstellung anzeigen (I)
 
 **Transporte - Abruf**
@@ -59,7 +60,7 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 
 **CSV-Daten-Assistent**
 - [ ] nur ein „Zuordnen“-Button, um alle Anlage auf einmal zuzuordnen
-- [ ] neu erstellte Anlage automatisch auswählen
+- [x] neu erstellte Anlage automatisch auswählen
 
 **Schiffe**
 - [ ] Fahrtrichtung von Schiffen
