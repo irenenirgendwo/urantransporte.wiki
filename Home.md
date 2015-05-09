@@ -26,22 +26,22 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 
 
 **Orte**
-- [ ] Orts-Constraint beim Abspeichern darf Name nicht leer sein (before_save o.ä.)
+- [x] Orts-Constraint beim Abspeichern darf Name nicht leer sein (before_save o.ä.)
 - [ ] evtl geokit-nominatem einbauen (Ortssuche noch nicht optimal)
-- [ ] Orte-Suche mit Pattern (also "Gronau" soll auch "Gronau (Westf)" finden
+- [x] Orte-Suche mit Pattern (also "Gronau" soll auch "Gronau (Westf)" finden. Schon erledigt? Tut jedenfalls.
 - [ ] Löschen von Orten überlegen
   - [ ] evtl. Bereinigen der Orte (d.h. automatisches Löschen aller nicht-referenzierten Orte)
 
 **CSV-Daten-Assistent**
 - [ ] von Atomanlagen statt Anlagen sprechen
-- [ ] Maßeinheiten und Umrechnung
+- [x] Maßeinheiten und Umrechnung
 
 **Transporte - Bearbeitung**
 - [x] Transportabschnittsanzeige weg, alles auf eine Seite 
-- [ ] Darstellung von Beobachtungen (nur für Redakteuer*innen) und Durchfahrtsorten in Transportanzeige (aktuell: verlinkt, ausreichend?)
+- [x] Darstellung von Beobachtungen (nur für Redakteuer*innen) und Durchfahrtsorten in Transportanzeige (aktuell: verlinkt, ausreichend?)
 - [ ] Darstellung von mehr Infos zu den Punkten auf der Karte bei drüber fahren (evtl. Beobachtungsbild o.ä.)
 - [ ] Transportabschnitte und Umschläge entsprechend des Ablaufs sortieren (Korrektur)
-- [ ] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto) (I)
+- [x] Überlegung der Mengendarstellung und Berechnung (Brutto, Netto) (aktuell ausreichend)
 - [x] Quellenangabe bei Transportdarstellung anzeigen (I)
 
 **Transporte - Abruf**
@@ -70,6 +70,7 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
 - [ ] Transporte aufspalten (Ist das wirklich notwendig? Ich denke da ist neuer Transport anlegen einfacher)
 - [ ] Daten berechnen aus Transporten (z.B. Import / Export - Mengen aus Gronau)
 - [ ] Abruf: Auswahl Start/Ziel-Anlage verbessern
+- [ ] Überlegung der Mengendarstellung und Umrechnung (Brutto, Netto, Behälter) 
 
 **Anlagen**
 - [ ] Anlagen zusammenführen
