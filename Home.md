@@ -22,15 +22,15 @@ Fehlt noch bei: Transportabschnitt (für Start bzw. Zielort des Abschnitts)
     - [x] Admins: Auswahlfenster für Ort 
   - [ ] Was bei nicht gefundenen Orten?
     - [x] Öffentlichkeit: Ort abspeichern ohne Koordinaten
-    - [ ] Admins: Ortseingabefenster für neuen Ort (nochmal überarbeiten)
+    - [ ] Admins: Ortseingabefenster für neuen Ort (so ok?)
 
 
 **Orte**
 - [x] Orts-Constraint beim Abspeichern darf Name nicht leer sein (before_save o.ä.)
 - [ ] evtl geokit-nominatem einbauen (Ortssuche noch nicht optimal)
 - [x] Orte-Suche mit Pattern (also "Gronau" soll auch "Gronau (Westf)" finden. Schon erledigt? Tut jedenfalls.
-- [ ] Löschen von Orten überlegen
-  - [ ] evtl. Bereinigen der Orte (d.h. automatisches Löschen aller nicht-referenzierten Orte)
+- [x] Löschen von Orten überlegen
+  - [x] evtl. Bereinigen der Orte (d.h. automatisches Löschen aller nicht-referenzierten Orte)
 
 **CSV-Daten-Assistent**
 - [ ] von Atomanlagen statt Anlagen sprechen
