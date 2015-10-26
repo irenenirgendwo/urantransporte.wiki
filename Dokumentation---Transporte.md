@@ -18,19 +18,14 @@ Alle Funktionalitäten, die angestoßen werden können (zum Beispiel durch eine 
 Hier eine kurze Übersicht über die Methoden:
 * `new, edit, create, update, destroy`: Diese Standard-Methoden dienen zum Anlegen neuer Transporte, Updaten bestehender oder Löschen von Transporten. Mit new und edit wird dabei jeweils ein Formular zum Erstellen bzw. Bearbeiten des Transports angezeigt, mit create und update die entsprechende Aktion beim Absenden des Formulars ausgeführt.
 * `set_aehnliche_transporte_options`: Diese Methode ermöglicht das Anzeigen von ähnlichen Transporten zu diesem Transport, also welchen um das gleiche Datum herum, gleichem Start- oder Zielort. Dabei wird die Methode 'get_transporte_around_options' aus dem Transport-Modell benutzt.
-
+* 'union' fügt mit der Methode add aus dem Transport-Modell einen anderen Transport zu diesem hinzu (dabei wird der hinzugefügte Transport gelöscht).
+* show zeigt einen Transport an. Die Transportabschnitte und Umschläge werden mit der `sort_abschnitte_and_umschlaege`-Methode aus dem Transport-Modell sortiert und entsprechend in einer grafischen Darstellung ausgegeben. Weiterhin werden alle Orte mit den entsprechenden Methoden aus dem Transport-Modell berechnet um eine Kartendarstellung zu ermöglichen. Die Kartendarstellung benutzt die json-Ausgabe der show-Funktion, welche die Orte und Routen entsprechend verarbeitbar aufbereitet. Mit der Javascript-Funktion allOrteMap aus der Datei geomap.js (in app/assets/javascript) werden diese json-Daten dann in die Karte integriert.
 
 ## AbfrageController und -Views
 
-Der AbfrageController gehört eigentlich auch zu den Transporten. Er ermöglicht verschiedene Suchfunktionen auf den Transporten.
+Der AbfrageController gehört eigentlich auch zu den Transporten. Er ermöglicht verschiedene Suchfunktionen auf den Transporten und eine unterschiedliche Darstellung der Ergebnisse.
 
-# Transportabschnitte
+Hier die Methoden:
+* 'index' zeigt die Abfragemaske mit verschiedenen Themenbereichen zur Auswahl. Für Auswahlboxen werden die in der Datenbank enthaltenen Stoffe, Anlagenkategorien und Anlagen geladen. Der View besteht aus einem großen Formular, bei dem entsprechende Eingaben (unter anderem auch der Radius um einen Ort) möglich sind.
+* 
 
-Ein Transport
-
-## Routen
-
-# Umschläge
-
-
-## Beobachtungen
