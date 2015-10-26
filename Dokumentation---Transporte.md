@@ -23,7 +23,7 @@ Hier eine kurze Übersicht über die Methoden:
 
 ## AbfrageController und -Views
 
-Der AbfrageController gehört eigentlich auch zu den Transporten. Er ermöglicht verschiedene Suchfunktionen auf den Transporten und eine unterschiedliche Darstellung der Ergebnisse.
+Der `AbfrageController` gehört eigentlich auch zu den Transporten. Er ermöglicht verschiedene Suchfunktionen auf den Transporten und eine unterschiedliche Darstellung der Ergebnisse.
 
 Hier die Methoden:
 * `index` zeigt die Abfragemaske mit verschiedenen Themenbereichen zur Auswahl. Für Auswahlboxen werden die in der Datenbank enthaltenen Stoffe, Anlagenkategorien und Anlagen geladen. Der View besteht aus einem großen Formular, bei dem entsprechende Eingaben (unter anderem auch der Radius um einen Ort) möglich sind.
