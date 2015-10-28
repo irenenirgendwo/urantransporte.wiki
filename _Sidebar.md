@@ -12,6 +12,7 @@
 * Anlagen
 * Beobachtungen
 * Benutzer*innen-Verwaltung
+* Firmen, Reedereien und Schiffe
 * [Routen](https://github.com/irenenirgendwo/urantransporte/wiki/Transportrouten)
 * Orte
 * Transportabschnitte und Umschläge
