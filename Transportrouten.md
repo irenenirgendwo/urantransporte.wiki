@@ -1,4 +1,4 @@
-# Routen (TODO)
+# Routen
 
 Transportrouten bestehen aus einer Liste von Orten, die in einer bestimmten Reihenfolge abgefahren werden. Damit sollen Transportwege abgebildet werden, die öfter genommen werden. Routen sollen so angelegt werden, dass jeweils ein Transportabschnitt einer Route zugeordnet werden kann, Beispiel ist ein Zugtransport von Maschen nach Hagen-Vorhalle. Darüber können für einen bestimmten Ort leichter die Transporte gefunden werden, die vermutlich durch diesen Ort gefahren sind, wenn er auf einer bestimmten, sich wiederholenden Route liegt und es müssen nicht für jeden Transport alle Durchfahrtsorte angegeben werden. 
 
