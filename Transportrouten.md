@@ -10,8 +10,15 @@ Das Durchfahrtsort-Modell ist relativ langweilig.
 Im DurchfahrtsorteController gibt es die Methoden `new`, `create` und `destroy` zum Anlegen und Löschen eines Durchfahrtsorts - auf Methoden zum Editieren wurde wegen der Einfachheit des Durchfahrtsort-Anlegens verzichtet. Dabei wird das new-Formular über die Anzeige einer ausgewählten Route ansteuerbar, die Route ist also bereits festgelegt. Beim Anlegen muss neben dem Ort dann also nur noch der Index angegeben werden, wo der Ort eingefügt werden soll.
 Mit den Methoden `schiebe_hoch` und `schiebe_runter` ist es möglich einen Durchfahrtsort innerhalb einer Route zu verschieben. Dabei wird auf der konkreten Route (also im Routen-Modell) die Methode `schiebe_hoch` bzw. `schiebe_runter` aufgerufen. Angesteuert werden diese beiden POST-Methoden mit Rauf- bzw. Runter-Pfeilen in der Anzeige der Route.
 
-### Routen-Modell
+### Route-Modell
 
+Das Route-Modell selber ist interessanter als das der Durchfahrtsorte. Hier sind die wesentlichen inhaltlichen Funktionalitäten zu Routen implementiert, gerade um die Durchfahrtsorte an der richtigen Stelle einzufügen, zu verschieben oder zu löschen. Die wichtigsten Methoden werden im Folgenden vorgestellt.
+* `ordered_orte`: Gibt eine nach Reihenfolge in der Route sortierte Liste der angefahrenen Orte zurück
+* `get_strecken`: Gibt eine Liste der Strecken zurück. Diese wird für die Kartendartstellung bei den [Transport-Anzeige-Blättern](https://github.com/irenenirgendwo/urantransporte/wiki/Dokumentation---Transporte#transportecontroller-und--views) benötigt.
+* `includes_ort?`: Stellt fest, ob ein bestimmter Ort in der Route enthalten ist
+* `schiebe_hoch(durchfahrtsort)` und `schiebe_runter(durchfahrtsort)`: Verschiebt einen Durchfahrtsort auf der Route in der Reihenfolge einen hoch oder einen runter. Wird vom `DurchfahrtsorteController` benutzt.
+* `decrease_indizes(ab_reihung)` wird benötigt beim Löschen eines Durchfahrtsortes im `DurchfahrtsorteController`, da dann die Reihungsnummern der darauffolgenden Durchfahrtsorte angepasst (runtergezählt) werden müssen.
+* `erhoehe_durchfahrtsort_indizes(ab_reihung)` wird benötigt um einen neuen Durchfahrtsort an der richtigen Stelle einzufügen (benötigt von der `create`-Methode im `DurchfahrtsorteController`). Alle darauf folgenden Reihungsnummern müssen dann nämlich erhöht werden.
 
 ### Routen-Anzeige
  
