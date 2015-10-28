@@ -13,6 +13,5 @@
 * Beobachtungen
 * Benutzer*innen-Verwaltung
 * [Routen](https://github.com/irenenirgendwo/urantransporte/wiki/Transportrouten)
-* Transportabschnitte und Umschläge
-* Transportrouten
 * Orte
+* Transportabschnitte und Umschläge
