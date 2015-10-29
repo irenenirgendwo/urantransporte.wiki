@@ -7,6 +7,7 @@
 ***
 
 ### Dokumentation
+* [Datenmodell](https://github.com/irenenirgendwo/urantransporte/wiki/Datenmodell)
 * [Transporte](https://github.com/irenenirgendwo/urantransporte/wiki/Dokumentation---Transporte)
 * Automatisches Einleseverfahren
 * Anlagen
