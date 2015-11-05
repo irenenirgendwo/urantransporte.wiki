@@ -11,7 +11,7 @@
 * [Transporte](https://github.com/irenenirgendwo/urantransporte/wiki/Dokumentation---Transporte)
 * Automatisches Einleseverfahren
 * Anlagen
-* Beobachtungen
+* [Beobachtungen](https://github.com/irenenirgendwo/urantransporte/wiki/Beobachtungen)
 * Benutzer*innen-Verwaltung
 * Firmen, Reedereien und Schiffe
 * [Routen](https://github.com/irenenirgendwo/urantransporte/wiki/Transportrouten)
