@@ -27,7 +27,14 @@ Die Bearbeitung und Löschung erfolgt über die Methoden `edit`, `update` und `d
 
 Ist bereits ein Transportabschnitt zugeordnet, wird der zugehörige Transport zusammen mit dem Transportabschnitt als Verlinkung in der Beobachtung angezeigt im Template `show_transportabschnitt`. 
 
-Wenn das noch nicht geschehen ist, werden mögliche passende Transportabschnitte und passende Transporte angezeigt. Diese werden in der show-Methode ermittelt über die Methode get_abschnitte_from_time des Transportabschnitt-Modells und die Methode get_transporte_around des Transport-Modells. Übergeben werden müssen jeweils das Beobachtungsdatum und bei den Transporten Toleranz-Tage, um die gesucht werden soll.
+Wenn das noch nicht geschehen ist, werden mögliche passende Transportabschnitte und passende Transporte angezeigt. Diese werden in der show-Methode ermittelt über die Methode `get_abschnitte_from_time` des Transportabschnitt-Modells und die Methode `get_transporte_around` des [Transport-Modells](https://github.com/irenenirgendwo/urantransporte/wiki/Dokumentation---Transporte#transport-modell). Übergeben werden müssen jeweils das Beobachtungsdatum und bei den Transporten Toleranz-Tage, um die gesucht werden soll. 
+
+Die Toleranztage können direkt angepasst werden, dabei hilft eine Javascript-Methode, `beobachtung_toleranz_tage()` in app/assets/javascripts/application.js, welche mit den eingetragen Tagen die Methode set_toleranz_tage im `BeobachtungenController` aufruft, welche das `show_transportabschnitt`-Template mit den neuen gefundenen Transporten und Transportabschnitten aktualisiert.
+
+Wird ein möglicher Transportabschnitt angezeigt, kann dieser gleich zugeordnet werden. Dazu wird die Methode `abschnitt_zuordnen `im `BeobachtungenController` aufgerufen, die den Transportabschnitt der Beobachtung auf den ausgewählten Abschnitt setzt.
+
+Wird kein Transportabschnitt, sondern ein passender Transport auserwählt, der noch keinen passenden Transportabschnitt hat, kann über "Transportabschnitt anlegen" direkt ein passender Transportabschnitt angelegt werden. Dabei werden Beobachtungs- und Transportdaten als Eingabehilfe angezeigt. Dann erfolgt über den `TransportabschnitteController` mittels den Methoden `new` und `create` die Erstellung des Transportabschnittes und dann wird automatisch die Methode `abschnitt_zuordnen `im `BeobachtungenController` aufgerufen und der neu erstellte Transportabschnitt der Beobachtung zugeordnet.
 
 ## Übersicht über die Beobachtungen
-Die Übersicht über die Beobachtungen erfolgt über die Methode `index` des `BeobachtungenControllers`.
+
+Die Übersicht über die Beobachtungen erfolgt über die Methode `index` des `BeobachtungenControllers`. Dabei werden standardmäßig nur die keinem Transport zugeordneten Beobachtungen angezeigt um eine direkte Bearbeitung zu ermöglichen. Es ist aber über einen Parameter (und eine seitliche Auswahlbox im View) auch umstellbar, dass alle oder nur die zugeordneten Beobachtungen angezeigt werden. Eine Sortierung nach Datum ist noch nicht möglich.
