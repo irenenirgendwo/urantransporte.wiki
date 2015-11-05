@@ -25,6 +25,9 @@ Die Bearbeitung und Löschung erfolgt über die Methoden `edit`, `update` und `d
 
 ### Zuordnen von Transportabschnitten
 
+Ist bereits ein Transportabschnitt zugeordnet, wird der zugehörige Transport zusammen mit dem Transportabschnitt als Verlinkung in der Beobachtung angezeigt im Template `show_transportabschnitt`. 
+
+Wenn das noch nicht geschehen ist, werden mögliche passende Transportabschnitte und passende Transporte angezeigt. Diese werden in der show-Methode ermittelt über die Methode get_abschnitte_from_time des Transportabschnitt-Modells und die Methode get_transporte_around des Transport-Modells. Übergeben werden müssen jeweils das Beobachtungsdatum und bei den Transporten Toleranz-Tage, um die gesucht werden soll.
 
 ## Übersicht über die Beobachtungen
 Die Übersicht über die Beobachtungen erfolgt über die Methode `index` des `BeobachtungenControllers`.
