@@ -7,8 +7,24 @@ Eine Beobachtung besteht mindestens aus einer Ankunftszeit (also einer Beobachtu
 ## Eingabe
 
 Die Eingabe einer Beobachtung erfolgt über ein Formular, welches sortiert verschiedene Angaben zu der gemachten Beobachtung abfragt - erst Grunddaten über Ort und Zeit, dann über nähere Beschreibungen. Benutzt werden dabei die `new`, `create`, `load_foto`, `update_foto` und `danke`-Methode des BeobachtungenController.
-Zunächst wird dabei über new das Formular angezeigt. Hier wird zur Ortseingabe das `ort_eingabe`-Template aus den Orte-Views eingebunden. Mittels Javascript wird je nach Auswahl des Verkehrträgers ein bestimmter zusätzlicher Teil des Formulars (beispielsweise zur Farbe der Lok) eingeblendet. Das dafür notwendige Java- bzw. CoffeeScript findet sich in app/assets/javascripts/beobachtungen.js.coffee.
+
+Zunächst wird dabei über new das Formular angezeigt. Hier wird zur Ortseingabe das `ort_eingabe`-Template aus den Orte-Views eingebunden. Mittels Javascript wird je nach Auswahl des Verkehrträgers ein bestimmter zusätzlicher Teil des Formulars (beispielsweise zur Farbe der Lok) eingeblendet.  Das dafür notwendige Java- bzw. CoffeeScript findet sich in app/assets/javascripts/beobachtungen.js.coffee. Bei Schiffen kann ein Schiff aus einer Liste ausgewählt werden und der Beobachtung zugeordenet werden, so ist es möglich zu identifizieren, wo das Schiff schonmal gesichtet wurde.
+
 Mit der Bestätigung des Formulars wird mit der Methode `create` eine neue Beobachtung erzeugt - wenn Ort und Ankunftszeit eingegeben wurden. Wenn kein Foto ausgewählt wurde, wird gleich eine danke-Seite eingeblendet (View `danke`), sonst kommt die eingebende Person zur Foto-upload-Seite die mit der Methode und dem View `load_foto` angezeigt wird (die Beobachtungs-Identifikationsnummer wird weiter übergeben). Nach dem Ausfüllen dieses Formulars und Hochladen des Fotos (in den Ordner public/fotos) mittels der Methode `update_foto` wird nun das danke-Formular angezeigt. 
+
 Eingeloggte Personen bekommen keine Danke-Seite angezeigt sondern stattdessen die angelegte Beobachtung mit einer Bestätigungsnotiz, dass sie erfolgreich angelegt wurde bzw. das Foto erfolgreich hochgeladen wurde.
 
 ## Anzeige und Bearbeitung
+
+Die Anzeige einer Beobachtung erfolgt über die Methode show im `BeobachtungenController`. Dabei ist es nach Rechten unterschiedlich was Personen können:
+* Nicht angemeldete Personen sehen die Beobachtung mit Grunddaten und Beschreibung (mit den beiden Templates `show_beschreibung` und `show_eckdaten`), können aber nichts ändern.
+* Subscriber, also angemeldete Personen sehen die Beobachtung und können die eigene Beobachtung ändern oder um ein Foto ergänzen. Geprüft wird die Berechtigung mit Hilfe von `edit_allowed?(username)` im `SessionsHelper`.
+* Editoren und Administrator*innen (geprüft über `is_editor?`) können alle Beobachtungen ändern, löschen, Fotos dazu hochladen und den Beobachtungen Transportabschnitte zuordnen (oder den zugeordneten Abschnitt ansehen), dazu gibt es in der Anzeige ein zusätzliches Template `show_transportabschnitt`.
+
+Die Bearbeitung und Löschung erfolgt über die Methoden `edit`, `update` und `destroy` des Controllers, die Ergänzung um ein Foto mit den Methoden `load_foto` und `update_foto`.
+
+### Zuordnen von Transportabschnitten
+
+
+## Übersicht über die Beobachtungen
+Die Übersicht über die Beobachtungen erfolgt über die Methode `index` des `BeobachtungenControllers`.
