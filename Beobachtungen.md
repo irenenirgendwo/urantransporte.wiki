@@ -1,10 +1,10 @@
-Transport-Beobachtungen können sowohl von außen stehenden über ein öffentliches Formular gemacht werden als auch von eingeloggten Benutzer*innen, darüber ist dann die Verifikation der Richtigkeit leichter. Damit die Beobachtungen einen Sinn haben, können sie bestimmten Transporten zugeordnet werden (bzw. eigentlich korrekt den Transportabschnitten).
+Transport-Beobachtungen können sowohl von außen stehenden über ein öffentliches Formular gemacht werden als auch von eingeloggten Benutzer*innen, darüber ist dann die Verifikation der Richtigkeit leichter. Damit die Beobachtungen einen Sinn haben, können sie bestimmten Transporten zugeordnet werden (bzw. eigentlich korrekt den Transportabschnitten). 
 
 ## Beobachtung
 
-Eine Beobachtung besteht mindestens aus einer Ankunftszeit (also einer Beobachtungszeit) und einem Beobachtungsort. Darüber hinaus enthält eine Beobachtung viele zusätzliche, mögliche Angaben über den Transport wie Fahrtrichtung, Kennzeichnung, Verkehrsmittel, Beschreibung, Begleitung, ein Verweis auf ein Foto. Darüber hinaus kann einer Beobachtung ein Transportabschnitt und ein Schiff zugeordnet werden.
+Eine Beobachtung besteht mindestens aus einer Ankunftszeit (also einer Beobachtungszeit) und einem Beobachtungsort. Darüber hinaus enthält eine Beobachtung viele zusätzliche, mögliche Angaben über den Transport wie Fahrtrichtung, Kennzeichnung, Verkehrsmittel, Beschreibung, Begleitung, ein Verweis auf ein Foto. Darüber hinaus kann einer Beobachtung ein Transportabschnitt und ein Schiff zugeordnet werden. Das Modell zur Beobachtung enthält darüber hinaus jedoch keine Methoden
 
-## Eingabe
+## Eingabe (BeobachtungenController)
 
 Die Eingabe einer Beobachtung erfolgt über ein Formular, welches sortiert verschiedene Angaben zu der gemachten Beobachtung abfragt - erst Grunddaten über Ort und Zeit, dann über nähere Beschreibungen. Benutzt werden dabei die `new`, `create`, `load_foto`, `update_foto` und `danke`-Methode des BeobachtungenController.
 
@@ -14,7 +14,7 @@ Mit der Bestätigung des Formulars wird mit der Methode `create` eine neue Beoba
 
 Eingeloggte Personen bekommen keine Danke-Seite angezeigt sondern stattdessen die angelegte Beobachtung mit einer Bestätigungsnotiz, dass sie erfolgreich angelegt wurde bzw. das Foto erfolgreich hochgeladen wurde.
 
-## Anzeige und Bearbeitung
+## Anzeige und Bearbeitung (BeobachtungenController)
 
 Die Anzeige einer Beobachtung erfolgt über die Methode show im `BeobachtungenController`. Dabei ist es nach Rechten unterschiedlich was Personen können:
 * Nicht angemeldete Personen sehen die Beobachtung mit Grunddaten und Beschreibung (mit den beiden Templates `show_beschreibung` und `show_eckdaten`), können aber nichts ändern.
@@ -23,7 +23,7 @@ Die Anzeige einer Beobachtung erfolgt über die Methode show im `BeobachtungenCo
 
 Die Bearbeitung und Löschung erfolgt über die Methoden `edit`, `update` und `destroy` des Controllers, die Ergänzung um ein Foto mit den Methoden `load_foto` und `update_foto`.
 
-### Zuordnen von Transportabschnitten
+### Zuordnen von Transportabschnitten (BeobachtungenController)
 
 Ist bereits ein Transportabschnitt zugeordnet, wird der zugehörige Transport zusammen mit dem Transportabschnitt als Verlinkung in der Beobachtung angezeigt im Template `show_transportabschnitt`. 
 
@@ -35,6 +35,8 @@ Wird ein möglicher Transportabschnitt angezeigt, kann dieser gleich zugeordnet 
 
 Wird kein Transportabschnitt, sondern ein passender Transport auserwählt, der noch keinen passenden Transportabschnitt hat, kann über "Transportabschnitt anlegen" direkt ein passender Transportabschnitt angelegt werden. Dabei werden Beobachtungs- und Transportdaten als Eingabehilfe angezeigt. Dann erfolgt über den `TransportabschnitteController` mittels den Methoden `new` und `create` die Erstellung des Transportabschnittes und dann wird automatisch die Methode `abschnitt_zuordnen `im `BeobachtungenController` aufgerufen und der neu erstellte Transportabschnitt der Beobachtung zugeordnet.
 
-## Übersicht über die Beobachtungen
+Das Löschen einer Zuordnung ist über die Methode `delete_zuordnung` möglich.
+
+## Übersicht über die Beobachtungen (BeobachtungeController#index)
 
 Die Übersicht über die Beobachtungen erfolgt über die Methode `index` des `BeobachtungenControllers`. Dabei werden standardmäßig nur die keinem Transport zugeordneten Beobachtungen angezeigt um eine direkte Bearbeitung zu ermöglichen. Es ist aber über einen Parameter (und eine seitliche Auswahlbox im View) auch umstellbar, dass alle oder nur die zugeordneten Beobachtungen angezeigt werden. Eine Sortierung nach Datum ist noch nicht möglich.
