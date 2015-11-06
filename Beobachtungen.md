@@ -23,7 +23,7 @@ Die Anzeige einer Beobachtung erfolgt über die Methode show im `BeobachtungenCo
 
 Die Bearbeitung und Löschung erfolgt über die Methoden `edit`, `update` und `destroy` des Controllers, die Ergänzung um ein Foto mit den Methoden `load_foto` und `update_foto`.
 
-### Zuordnen von Transportabschnitten (show, set_toleranz_tage)
+### Zuordnen von Transportabschnitten
 
 Ist bereits ein Transportabschnitt zugeordnet, wird der zugehörige Transport zusammen mit dem Transportabschnitt als Verlinkung in der Beobachtung angezeigt im Template `show_transportabschnitt`. 
 
