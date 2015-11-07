@@ -4,7 +4,9 @@ Transport-Beobachtungen können sowohl von außen stehenden über ein öffentlic
 
 Eine Beobachtung besteht mindestens aus einer Ankunftszeit (also einer Beobachtungszeit) und einem Beobachtungsort. Darüber hinaus enthält eine Beobachtung viele zusätzliche, mögliche Angaben über den Transport wie Fahrtrichtung, Kennzeichnung, Verkehrsmittel, Beschreibung, Begleitung, ein Verweis auf ein Foto. Darüber hinaus kann einer Beobachtung ein Transportabschnitt und ein Schiff zugeordnet werden. Das Modell zur Beobachtung enthält darüber hinaus jedoch keine Methoden
 
-## Eingabe (BeobachtungenController)
+## BeobachtungenController und Views
+
+### Eingabe
 
 Die Eingabe einer Beobachtung erfolgt über ein Formular, welches sortiert verschiedene Angaben zu der gemachten Beobachtung abfragt - erst Grunddaten über Ort und Zeit, dann über nähere Beschreibungen. Benutzt werden dabei die `new`, `create`, `load_foto`, `update_foto` und `danke`-Methode des BeobachtungenController.
 
@@ -14,7 +16,7 @@ Mit der Bestätigung des Formulars wird mit der Methode `create` eine neue Beoba
 
 Eingeloggte Personen bekommen keine Danke-Seite angezeigt sondern stattdessen die angelegte Beobachtung mit einer Bestätigungsnotiz, dass sie erfolgreich angelegt wurde bzw. das Foto erfolgreich hochgeladen wurde.
 
-## Anzeige und Bearbeitung (BeobachtungenController)
+### Anzeige und Bearbeitung
 
 Die Anzeige einer Beobachtung erfolgt über die Methode show im `BeobachtungenController`. Dabei ist es nach Rechten unterschiedlich was Personen können:
 * Nicht angemeldete Personen sehen die Beobachtung mit Grunddaten und Beschreibung (mit den beiden Templates `show_beschreibung` und `show_eckdaten`), können aber nichts ändern.
@@ -37,6 +39,6 @@ Wird kein Transportabschnitt, sondern ein passender Transport auserwählt, der n
 
 Das Löschen einer Zuordnung ist über die Methode `delete_zuordnung` möglich.
 
-## Übersicht über die Beobachtungen (BeobachtungeController#index)
+### Übersicht über die Beobachtungen
 
 Die Übersicht über die Beobachtungen erfolgt über die Methode `index` des `BeobachtungenControllers`. Dabei werden standardmäßig nur die keinem Transport zugeordneten Beobachtungen angezeigt um eine direkte Bearbeitung zu ermöglichen. Es ist aber über einen Parameter (und eine seitliche Auswahlbox im View) auch umstellbar, dass alle oder nur die zugeordneten Beobachtungen angezeigt werden. Eine Sortierung nach Datum ist noch nicht möglich.
